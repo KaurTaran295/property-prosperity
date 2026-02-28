@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://property-prosperity.web.app/sitemap.xml
